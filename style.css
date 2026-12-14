@@ -1,0 +1,38 @@
+body {
+  background-color: #f4f1ea;
+  color: #222222;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  margin: 40px;
+}
+
+h1 {
+  color: #1d3557;
+  text-align: center;
+}
+
+h2 {
+  color: #1d3557;
+}
+
+a {
+  color: #b5451b;
+  font-weight: bold;
+}
+
+img {
+  border: 1px solid #cccccc;
+}
+
+.my-work {
+  margin: 20px;
+}
+
+.work-card {
+  background-color: #ffffff;
+  border: 2px solid #1d3557;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px #999999;
+  margin: 20px;
+  padding: 20px;
+}
